@@ -3,15 +3,10 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		502A8D001B906E0100EEF3F3 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A8CFF1B906E0100EEF3F3 /* AppDelegate.swift */; };
-		502A8D021B906E0100EEF3F3 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A8D011B906E0100EEF3F3 /* ViewController.swift */; };
-		502A8D051B906E0100EEF3F3 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 502A8D031B906E0100EEF3F3 /* Main.storyboard */; };
-		502A8D071B906E0100EEF3F3 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 502A8D061B906E0100EEF3F3 /* Images.xcassets */; };
-		502A8D0A1B906E0100EEF3F3 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = 502A8D081B906E0100EEF3F3 /* LaunchScreen.xib */; };
 		502A8D161B906E0100EEF3F3 /* MemeMe1_0Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A8D151B906E0100EEF3F3 /* MemeMe1_0Tests.swift */; };
 		502A8D201B90784200EEF3F3 /* Meme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A8D1F1B90784200EEF3F3 /* Meme.swift */; };
 /* End PBXBuildFile section */
@@ -29,11 +24,7 @@
 /* Begin PBXFileReference section */
 		502A8CFA1B906E0100EEF3F3 /* MemeMe1.0.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MemeMe1.0.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		502A8CFE1B906E0100EEF3F3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		502A8CFF1B906E0100EEF3F3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		502A8D011B906E0100EEF3F3 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		502A8D041B906E0100EEF3F3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		502A8D061B906E0100EEF3F3 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
-		502A8D091B906E0100EEF3F3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
 		502A8D0F1B906E0100EEF3F3 /* MemeMe1.0Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MemeMe1.0Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		502A8D141B906E0100EEF3F3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		502A8D151B906E0100EEF3F3 /* MemeMe1_0Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemeMe1_0Tests.swift; sourceTree = "<group>"; };
@@ -80,11 +71,7 @@
 			isa = PBXGroup;
 			children = (
 				502A8D1F1B90784200EEF3F3 /* Meme.swift */,
-				502A8CFF1B906E0100EEF3F3 /* AppDelegate.swift */,
-				502A8D011B906E0100EEF3F3 /* ViewController.swift */,
-				502A8D031B906E0100EEF3F3 /* Main.storyboard */,
 				502A8D061B906E0100EEF3F3 /* Images.xcassets */,
-				502A8D081B906E0100EEF3F3 /* LaunchScreen.xib */,
 				502A8CFD1B906E0100EEF3F3 /* Supporting Files */,
 			);
 			path = MemeMe1.0;
@@ -159,7 +146,7 @@
 		502A8CF21B906E0100EEF3F3 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastUpgradeCheck = 0640;
+				LastUpgradeCheck = 1500;
 				ORGANIZATIONNAME = "Hoff Silva";
 				TargetAttributes = {
 					502A8CF91B906E0100EEF3F3 = {
@@ -172,8 +159,8 @@
 				};
 			};
 			buildConfigurationList = 502A8CF51B906E0100EEF3F3 /* Build configuration list for PBXProject "MemeMe1.0" */;
-			compatibilityVersion = "Xcode 3.2";
-			developmentRegion = English;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
@@ -195,8 +182,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				502A8D051B906E0100EEF3F3 /* Main.storyboard in Resources */,
-				502A8D0A1B906E0100EEF3F3 /* LaunchScreen.xib in Resources */,
 				502A8D071B906E0100EEF3F3 /* Images.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -216,8 +201,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				502A8D201B90784200EEF3F3 /* Meme.swift in Sources */,
-				502A8D021B906E0100EEF3F3 /* ViewController.swift in Sources */,
-				502A8D001B906E0100EEF3F3 /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -230,33 +213,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		502A8D111B906E0100EEF3F3 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 502A8CF91B906E0100EEF3F3 /* MemeMe1.0 */;
-			targetProxy = 502A8D101B906E0100EEF3F3 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
-/* Begin PBXVariantGroup section */
-		502A8D031B906E0100EEF3F3 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				502A8D041B906E0100EEF3F3 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-		502A8D081B906E0100EEF3F3 /* LaunchScreen.xib */ = {
-			isa = PBXVariantGroup;
-			children = (
-				502A8D091B906E0100EEF3F3 /* Base */,
-			);
-			name = LaunchScreen.xib;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		502A8D171B906E0100EEF3F3 /* Debug */ = {
@@ -295,11 +251,12 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -333,9 +290,10 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
