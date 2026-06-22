@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		502A8D161B906E0100EEF3F3 /* MemeMe1_0Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A8D151B906E0100EEF3F3 /* MemeMe1_0Tests.swift */; };
 		502A8D201B90784200EEF3F3 /* Meme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502A8D1F1B90784200EEF3F3 /* Meme.swift */; };
+		D22B271EA588AEB4AC599A96 /* MemeMeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65654E60ABA9CA40B937AA3B /* MemeMeApp.swift */; };
+		20D2315A5570FD6CDF57D842 /* MemeEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B0BA10D111330754D0F91E7 /* MemeEditorView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -29,6 +31,8 @@
 		502A8D141B906E0100EEF3F3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		502A8D151B906E0100EEF3F3 /* MemeMe1_0Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemeMe1_0Tests.swift; sourceTree = "<group>"; };
 		502A8D1F1B90784200EEF3F3 /* Meme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Meme.swift; sourceTree = "<group>"; };
+		65654E60ABA9CA40B937AA3B /* MemeMeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemeMeApp.swift; sourceTree = "<group>"; };
+		9B0BA10D111330754D0F91E7 /* MemeEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemeEditorView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -70,6 +74,8 @@
 		502A8CFC1B906E0100EEF3F3 /* MemeMe1.0 */ = {
 			isa = PBXGroup;
 			children = (
+				65654E60ABA9CA40B937AA3B /* MemeMeApp.swift */,
+				9B0BA10D111330754D0F91E7 /* MemeEditorView.swift */,
 				502A8D1F1B90784200EEF3F3 /* Meme.swift */,
 				502A8D061B906E0100EEF3F3 /* Images.xcassets */,
 				502A8CFD1B906E0100EEF3F3 /* Supporting Files */,
@@ -200,6 +206,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D22B271EA588AEB4AC599A96 /* MemeMeApp.swift in Sources */,
+				20D2315A5570FD6CDF57D842 /* MemeEditorView.swift in Sources */,
 				502A8D201B90784200EEF3F3 /* Meme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
